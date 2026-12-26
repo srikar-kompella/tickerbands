@@ -27,7 +27,7 @@ from typing import Any
 from analysis import market_clock as mc
 from analysis import options_iv, research_quality, vol_bands
 from analysis.fundamentals_ttm import DIVERGENCE_LIMIT
-from analysis.news_relevance import MIN_HEADLINES_FOR_SENTIMENT, MIN_TAGGED_SOCIAL, signed
+from analysis.news_relevance import MIN_HEADLINES_FOR_SENTIMENT, MIN_TAGGED_SOCIAL
 
 BAND_Z = 1.28
 ANALYST_MAX_AGE_DAYS = 62     # Finnhub monthly snapshot older than ~2 months = stale

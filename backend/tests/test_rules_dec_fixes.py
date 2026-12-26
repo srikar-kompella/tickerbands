@@ -13,7 +13,7 @@ import datetime as dt
 
 import pytest
 
-from analysis import research_quality, rules_check, rules_store, rules_verdict, vol_bands
+from analysis import research_quality, rules_store, rules_verdict, vol_bands
 from providers.schwab import normalize_transactions
 from tests.test_rules_check import account, ctx, filler, holding, ny, row, run, state
 

@@ -3,7 +3,7 @@ report: a ≥2σ session explained by the market (net of beta × SPY under one
 daily σ) is marked and needs no news cause."""
 import datetime as dt
 
-from analysis import screener, vol_bands
+from analysis import screener
 
 
 def _bars(closes, start=dt.date(2026, 6, 1)):

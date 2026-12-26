@@ -5,7 +5,6 @@ capability (Schwab normalizer + mock), `rules_check` on the analysis payload
 group, the HTML export section, and GET /api/rules/overview.
 Fictional ZZ tickers in rules; the mock account's symbols come from mock.py.
 """
-import datetime as dt
 import json
 
 import pytest

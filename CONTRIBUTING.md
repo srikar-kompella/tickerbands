@@ -24,6 +24,7 @@ walkthrough, and the constitution.
 
 ## Pull requests
 
+- Backend lint: run `ruff check backend` from the repository root with Ruff 0.16.3.
 - Backend: `cd backend && TICKERBANDS_HOME=/tmp/tl TICKERBANDS_DB_PATH=/tmp/t.db
   python3 -m pytest tests -q` — everything green, new behavior needs tests.
 - Frontend: `cd frontend && npm run typecheck` — clean.

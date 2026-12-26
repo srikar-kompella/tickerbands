@@ -2698,7 +2698,7 @@ def build_claude_prompt(a: dict) -> str:
         "   - no unconfirmed report or open investigation sits in `hard_flags` or "
         "`soft_signals`, and each soft signal names its two periods or its filing, and "
         "starts with its rule key in square brackets;",
-        *(([f"   - every falsifier in <my_rules> has one `falsifier_watch` entry (id, state, "
+        *((["   - every falsifier in <my_rules> has one `falsifier_watch` entry (id, state, "
             "fact, source, date), and each triggered one cites a source you opened in this "
             "session;"] if f_ids else [])
           + ["   - `owner_note` starts from the status and the falsifiers; no add or buy is "

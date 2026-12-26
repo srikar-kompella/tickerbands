@@ -43,7 +43,6 @@ def _seed_watchlist_once() -> int:
     this never runs again.
     """
     import json
-    import os
     from db import connect
 
     if env("SKIP_SEED"):  # tests want empty watchlists
